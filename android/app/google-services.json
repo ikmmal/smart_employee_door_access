@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "315803011032",
+    "project_id": "nfc-project-2e5e3",
+    "storage_bucket": "nfc-project-2e5e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:315803011032:android:3ec3fda7555c1de7b094ad",
+        "android_client_info": {
+          "package_name": "com.example.smart_employee_door_access"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABBKduW6mJ823wzFIPOzaVyXOT11EPD8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
